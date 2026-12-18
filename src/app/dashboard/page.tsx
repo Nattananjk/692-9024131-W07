@@ -3,6 +3,7 @@ import { LineChart01 } from "@/components/line-chart-01";
 import { BarChart02 } from "@/components/bar-chart-02";
 import { DoughnutChart03 } from "@/components/doughnut-chart-03";
 import { HorizontalBar04 } from "@/components/horizontal-bar-04";
+import { LineChart02 } from "@/components/line-chart-02";
 
 export default function Dashboard() {
   return (
@@ -15,7 +16,7 @@ export default function Dashboard() {
               Movie Box Office Analytics Dashboard
             </h1>
             <p className="text-blue-100 text-sm mt-1">
-              วิเคราะห์ข้อมูลรายได้และสถิติภาพยนตร์จากฐานข้อมูล Top Opening (4 Charts)
+              วิเคราะห์ข้อมูลรายได้และสถิติภาพยนตร์จากฐานข้อมูล Top Opening (5 Charts)
             </p>
           </div>
           <Link
@@ -26,7 +27,7 @@ export default function Dashboard() {
           </Link>
         </div>
 
-        {/* Grid 2x2 แสดงกราฟทั้ง 4 ตัว */}
+        {/* Grid 2x2 แสดงกราฟทั้ง 5 ตัว */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
           {/* กราฟที่ 1: Line Chart */}
           <div className="bg-white rounded-2xl shadow-md p-6 border border-slate-100">
@@ -58,6 +59,14 @@ export default function Dashboard() {
               4. อันดับจำนวนโรงฉายสูงสุด
             </h2>
             <HorizontalBar04 />
+          </div>
+
+          {/* กราฟที่ 5: Line Chart 02 (W07 Sub Query) */}
+          <div className="bg-white rounded-2xl shadow-md p-6 border border-slate-100 lg:col-span-2">
+            <h2 className="text-sm font-semibold text-slate-500 uppercase tracking-wider mb-3">
+              5. เปรียบเทียบค่าเฉลี่ย สูงสุด ต่ำสุด และค่าเฉลี่ยรวมรายปี (W07 Sub Query)
+            </h2>
+            <LineChart02 />
           </div>
         </div>
       </div>
